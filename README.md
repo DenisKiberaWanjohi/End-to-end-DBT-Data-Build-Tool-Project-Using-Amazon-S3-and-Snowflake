@@ -1,4 +1,4 @@
-# End-to-End dbt Project Using Amazon S3 and Snowflake
+# End-to-End DBT (Data Build Tool) Project Using Amazon S3 and Snowflake
 
 ## 📘 Overview
 This project implements an **end-to-end data analytics pipeline** for the **MovieLens dataset**, which mimicks Netflix data, using **dbt (Data Build Tool)**, **Amazon S3**, and **Snowflake**.  
